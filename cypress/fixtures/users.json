@@ -1,0 +1,10 @@
+{
+  "validUser": {
+    "email": "admin@mockbank.com",
+    "password": "123456"
+  },
+  "invalidUser": {
+    "email": "teste@mockbank.com",
+    "password": "senhaerrada"
+  }
+}
